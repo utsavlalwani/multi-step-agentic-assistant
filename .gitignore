@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.db
+__pycache__/
+.venv/
+logs/
+data/
+*.pyc
+.pytest_cache/
+dist/
+*.egg-info/
+.idea/
+.vscode/
